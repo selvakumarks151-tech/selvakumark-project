@@ -17,7 +17,7 @@ const recipes = [
 // RENDER FUNCTION
 // ======================
 
-const recipeContainer = document.getElementById("recipe-container");
+const eecipeContainer = document.getElementById("recipe-container");
 
 const renderRecipes = (recipesList) => {
   recipeContainer.innerHTML = "";
@@ -42,7 +42,7 @@ const renderRecipes = (recipesList) => {
 
 renderRecipes(recipes);
 
-const recipes = [
+const eecipes = [
     {
         name: "Pancakes",
         category: "Breakfast",
